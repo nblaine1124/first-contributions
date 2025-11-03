@@ -246,6 +246,7 @@
 - [Muzided](https://github.com/Muzided)
 - [Godfrey]
 - [d31c1de]
+- [Noah Blaine](https://github.com/nblaine1124)
 - [Aditya](https://github.com/Aditya-maharshi)
 - [PenguinCre8te](https://https://github.com/PenguinCre8te)
 - [M A](https://github.com/m-a45)
